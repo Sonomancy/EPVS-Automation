@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+.DS_Store
+
+# Database
+*.db
+epvs_data.db
+
+# Logs and Debug
+*.log
+*.png
+debug_output.txt
